@@ -34,3 +34,4 @@ Fonctionnalités:
 - Description produit
 - Commentaire
 - Formulaire de contact
+- Payer
