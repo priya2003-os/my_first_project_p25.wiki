@@ -12,3 +12,25 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
 
 ## Identifier les principalles fonctionnnalités
 A ajouter dans le "dashboard" du repository.
+
+Quoi => Proposer des produits(éxotique) qui sont non ou peu accessible en France
+Qui=> consommateur qui aiment la gastronomie du monde
+comment=> partenariat avec les producteurs ou commerces étrangers
+
+Ce site a pour objectif de vendre des produits typiques et traditionnels de certains pays(Japon, Canada, Chine, etc) qu'on ne trouvent pas facilement en France et regroupés sur un seul site. Ces produits sont destinés à des consommateurs qui aiment la gastronomie du monde. Le choix des fournisseurs sera effectué sur les critères "Produit de terroir" "Mode de fabrication". 
+
+Users:
+- Visiteur
+- Membre (client)
+- Le commerçant
+- L'administrateur
+
+
+Fonctionnalités:
+- Connexion
+- Déconnexion
+- Inscription
+- Panier
+- Description produit
+- Commentaire
+- Formulaire de contact
