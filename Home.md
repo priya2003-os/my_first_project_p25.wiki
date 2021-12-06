@@ -20,27 +20,26 @@ Le choix des fournisseurs sera effectué sur les critères:
 Détailler le "qui", les rôles, qui fait quoi dans mon application.
 ->Administrateur : un rôle qui permet de tout faire dans l'application, comme éditer, supprimer n'importe qu'elle données.
 Users:
-- Visiteur
-- Membre (client)
-- Le commerçant
-- L'administrateur
+- Visiteur (consulte les produits, voir les commentaires)
+- Membre (client qui peut effectuer des achats)
+- L'administrateur (gestion du site)
 
 ## Identifier les principales fonctionnalités
-A ajouter dans le "Dashboard" du Repository.
+A ajouter dans le "Dashboard" du Repository".
 
 Fonctionnalités:
 - Connexion
 - Déconnexion
 - Inscription
-- Compte client (suivi de commande, facture, repasser commande, fiche client,)
-- Panier
+- Compte client (suivi de commande, facture, repasser commande, fiche client,...)
+- Carte de fidélité/parrainage
 - Description produit
-- Commentaire
+- Filtre/pertinence
 - Evaluation des produits vendus
-- Formulaire de contact
-- Payer
+- Commentaire
 - Question/Réponse entre internautes
 - Vente complémentaire (Suggestion de produit)
-- Carte de fidélité/parrainage
-- Filtre/pertinence
+- Panier
+- Payer
+- Formulaire de contact
 - Dashboard (administrateur)
