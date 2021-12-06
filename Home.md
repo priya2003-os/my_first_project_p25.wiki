@@ -1,4 +1,4 @@
-# Wiki de mon projet chef d'oeuvre
+# Wiki de mon projet "chef d'oeuvre"
 
 ## Pitch du projet
 Quoi (problème) pour qui(les utilisateurs) comment (solution).
@@ -6,25 +6,27 @@ Quoi (problème) pour qui(les utilisateurs) comment (solution).
 
 Objectif : résumer tout cela en quelques phrases synthétiques (4/5 phrases). 
 
-## Les utilisateurs de mon application
-Détailler le "qui", les rôles, qui fait quoi dans mon application.
-->Administrateur : un rôle qui permet de tout faire dans l'application, comme éditer, supprimer n'importe qu'elle données.
-
-## Identifier les principales fonctionnalités
-A ajouter dans le "dashboard" du repository.
-
-Quoi => Proposer des produits(éxotique) qui sont non ou peu accessible en France
+Quoi => Proposer des produits(exotique) qui sont non ou peu accessible en France
 Qui=> consommateur qui aiment la gastronomie du monde
 comment=> partenariat avec les producteurs ou commerces étrangers
 
-Ce site a pour objectif de vendre des produits atypiques et traditionnels de certains pays(Japon, Canada, Chine, etc) qu'on ne trouvent pas facilement en France et regroupés sur un seul site. Ces produits sont destinés à des consommateurs qui aiment la gastronomie du monde et qui aiment cuisiner. Le choix des fournisseurs sera effectué sur les critères "Produit de terroir" "Mode de fabrication". 
+Ce site a pour objectif de vendre des produits atypiques et traditionnels de certains pays(Japon, Canada, Chine, etc) qu'on ne trouvent pas facilement en France et regroupés sur un seul site. Ces produits sont destinés à des consommateurs qui aiment la gastronomie du monde et qui aiment cuisiner. 
+Le choix des fournisseurs sera effectué sur les critères:
+- Produit de terroir 
+- Mode de fabrication
+- Rareté 
 
+## Les utilisateurs de mon application
+Détailler le "qui", les rôles, qui fait quoi dans mon application.
+->Administrateur : un rôle qui permet de tout faire dans l'application, comme éditer, supprimer n'importe qu'elle données.
 Users:
 - Visiteur
 - Membre (client)
 - Le commerçant
 - L'administrateur
 
+## Identifier les principales fonctionnalités
+A ajouter dans le "Dashboard" du Repository.
 
 Fonctionnalités:
 - Connexion
