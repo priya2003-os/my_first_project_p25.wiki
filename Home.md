@@ -32,6 +32,7 @@ Fonctionnalités:
 - Connexion
 - Déconnexion
 - Inscription
+- Compte client (suivi de commande, facture, repasser commande, fiche client,)
 - Panier
 - Description produit
 - Commentaire
