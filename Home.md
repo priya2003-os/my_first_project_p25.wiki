@@ -21,7 +21,7 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
 ->Administrateur : un rôle qui permet de tout faire dans l'application, comme éditer, supprimer n'importe qu'elle données.
 Users:
 - Visiteur (consulte les produits, voir les commentaires)
-- Membre (client qui peut effectuer des achats)
+- Client (client qui peut effectuer des achats)
 - Modérateur
 - L'administrateur (gestion du site)
 
