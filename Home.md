@@ -28,11 +28,11 @@ Users:
 A ajouter dans le "Dashboard" du Repository".
 
 Fonctionnalités:
-- Connexion
+- Connexion (Identifiant + MDP + Mot de passe oublié)
 - Déconnexion
-- Inscription
+- Inscription (email + Pseudo + MDP crypté)
 - Compte client (suivi de commande, facture, repasser commande, fiche client,...)
-- Carte de fidélité/parrainage
+- Carte de fidélité/parrainage (avantage en bon d'achat/ parrainage d'autres clients avec avantage)
 - Description produit
 - Filtre/pertinence
 - Evaluation des produits vendus
