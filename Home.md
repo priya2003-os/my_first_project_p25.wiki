@@ -38,5 +38,6 @@ Fonctionnalités:
 - Payer
 - Question/Réponse entre internautes
 - Vente complémentaire (Suggestion de produit)
-- Carte de fidélité
+- Carte de fidélité/parrainage
 - Filtre/pertinence
+- Dashboard (administrateur)
