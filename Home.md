@@ -22,6 +22,7 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
 Users:
 - Visiteur (consulte les produits, voir les commentaires)
 - Membre (client qui peut effectuer des achats)
+- Modérateur
 - L'administrateur (gestion du site)
 
 ## Identifier les principales fonctionnalités
