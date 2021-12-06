@@ -10,14 +10,14 @@ Objectif : résumer tout cela en quelques phrases synthétiques (4/5 phrases).
 Détailler le "qui", les rôles, qui fait quoi dans mon application.
 ->Administrateur : un rôle qui permet de tout faire dans l'application, comme éditer, supprimer n'importe qu'elle données.
 
-## Identifier les principalles fonctionnnalités
+## Identifier les principales fonctionnalités
 A ajouter dans le "dashboard" du repository.
 
 Quoi => Proposer des produits(éxotique) qui sont non ou peu accessible en France
 Qui=> consommateur qui aiment la gastronomie du monde
 comment=> partenariat avec les producteurs ou commerces étrangers
 
-Ce site a pour objectif de vendre des produits typiques et traditionnels de certains pays(Japon, Canada, Chine, etc) qu'on ne trouvent pas facilement en France et regroupés sur un seul site. Ces produits sont destinés à des consommateurs qui aiment la gastronomie du monde. Le choix des fournisseurs sera effectué sur les critères "Produit de terroir" "Mode de fabrication". 
+Ce site a pour objectif de vendre des produits atypiques et traditionnels de certains pays(Japon, Canada, Chine, etc) qu'on ne trouvent pas facilement en France et regroupés sur un seul site. Ces produits sont destinés à des consommateurs qui aiment la gastronomie du monde et qui aiment cuisiner. Le choix des fournisseurs sera effectué sur les critères "Produit de terroir" "Mode de fabrication". 
 
 Users:
 - Visiteur
@@ -33,5 +33,10 @@ Fonctionnalités:
 - Panier
 - Description produit
 - Commentaire
+- Evaluation des produits vendus
 - Formulaire de contact
 - Payer
+- Question/Réponse entre internautes
+- Vente complémentaire (Suggestion de produit)
+- Carte de fidélité
+- Filtre/pertinence
